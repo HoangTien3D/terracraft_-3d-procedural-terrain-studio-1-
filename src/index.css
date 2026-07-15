@@ -1,0 +1,124 @@
+@import "tailwindcss";
+@import "golden-layout/dist/css/goldenlayout-base.css";
+@import "golden-layout/dist/css/themes/goldenlayout-dark-theme.css";
+
+@theme {
+  --color-brand-blue: #3b82f6;
+  --color-brand-bg: #0f0f11;
+  --color-brand-sidebar: #141417;
+  --color-brand-header: #18181b;
+  --color-brand-input: #252529;
+  --color-brand-border: #2d2d33;
+  --color-brand-inner-border: #3f3f46;
+  --color-brand-text: #e0e0e0;
+  --color-brand-muted: #a1a1aa;
+}
+
+/* Custom compact scrollbar matching the theme */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #141417;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #2d2d33;
+  border-radius: 2px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #3f3f46;
+}
+
+/* 
+ * Golden Layout Styling Overrides 
+ * Transforms Golden Layout into a gorgeous, unified modern dark CAD theme
+ */
+.lm_container {
+  background-color: #0F0F11 !important;
+}
+
+.lm_header {
+  background: #18181B !important;
+  border-bottom: 1px solid #2D2D33 !important;
+  height: 28px !important;
+  padding: 0 !important;
+}
+
+.lm_header .lm_tabs {
+  height: 28px !important;
+}
+
+.lm_header .lm_tab {
+  background: #18181B !important;
+  color: #A1A1AA !important;
+  border-right: 1px solid #2D2D33 !important;
+  border-top: none !important;
+  border-bottom: none !important;
+  height: 28px !important;
+  line-height: 28px !important;
+  font-family: ui-sans-serif, system-ui, sans-serif !important;
+  font-size: 10px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.05em !important;
+  text-transform: uppercase !important;
+  padding: 0 16px !important;
+  margin: 0 !important;
+  transition: all 0.2s ease !important;
+}
+
+.lm_header .lm_tab:hover {
+  background: #252529 !important;
+  color: #E0E0E0 !important;
+}
+
+.lm_header .lm_tab.lm_active {
+  background: #141417 !important;
+  color: #3b82f6 !important;
+  border-bottom: 2px solid #3b82f6 !important;
+}
+
+.lm_header .lm_tab .lm_close_tab {
+  background-size: 8px !important;
+  width: 12px !important;
+  height: 12px !important;
+  top: 8px !important;
+  right: 6px !important;
+  opacity: 0.4 !important;
+  transition: opacity 0.2s ease !important;
+}
+
+.lm_header .lm_tab .lm_close_tab:hover {
+  opacity: 1 !important;
+}
+
+.lm_splitter {
+  background: #18181B !important;
+  opacity: 1 !important;
+  z-index: 5 !important;
+  transition: background-color 0.2s ease !important;
+}
+
+.lm_splitter:hover,
+.lm_splitter.lm_dragging {
+  background: #3b82f6 !important;
+}
+
+.lm_content {
+  background: #141417 !important;
+  border: none !important;
+}
+
+.lm_controls .lm_tab_button {
+  filter: invert(1) brightness(0.8) !important;
+  opacity: 0.5 !important;
+  transition: opacity 0.2s ease !important;
+}
+
+.lm_controls .lm_tab_button:hover {
+  opacity: 1 !important;
+}
+
